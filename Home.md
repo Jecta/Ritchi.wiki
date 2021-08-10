@@ -1,1 +1,1 @@
-Welcome to the Ritchi wiki!
+#### view navbar
